@@ -1,0 +1,348 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mazen Alarousy | Senior Graphic Designer | Brand Identity &amp; Packaging</title>
+<meta name="description" content="Mazen Alarousy is a senior graphic designer in Cairo, Egypt, working on brand identity, packaging and social media design for companies across Egypt and the Gulf.">
+<link rel="canonical" href="https://mazen-alarousy.pages.dev/">
+<meta name="author" content="Mazen Alarousy">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="theme-color" content="#050607">
+
+<!-- Google Search Console: paste the verification meta tag the console gives you on the line below -->
+<!-- <meta name="google-site-verification" content=""> -->
+
+<meta property="og:type" content="profile">
+<meta property="og:site_name" content="Mazen Alarousy">
+<meta property="og:url" content="https://mazen-alarousy.pages.dev/">
+<meta property="og:title" content="Mazen Alarousy | Senior Graphic Designer, Brand Identity &amp; Packaging">
+<meta property="og:description" content="Brand identity, packaging and social design from Cairo. 27 brand identities and 300+ clients for companies in Egypt, Saudi Arabia, Jordan and Turkey.">
+<meta property="og:image" content="https://mazen-alarousy.pages.dev/assets/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Mazen Alarousy, senior graphic designer, brand identity and packaging, Cairo, Egypt">
+<meta property="og:locale" content="en_US">
+<meta property="og:locale:alternate" content="ar_EG">
+<meta property="profile:first_name" content="Mazen">
+<meta property="profile:last_name" content="Alarousy">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Mazen Alarousy | Senior Graphic Designer">
+<meta name="twitter:description" content="Brand identity, packaging and social design from Cairo, Egypt.">
+<meta name="twitter:image" content="https://mazen-alarousy.pages.dev/assets/og-image.png">
+
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<link rel="preload" href="assets/fonts/Inter-var.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/css/style.css">
+<script defer src="assets/motion.js"></script>
+<script defer src="assets/slider.js"></script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "@id": "https://mazen-alarousy.pages.dev/#person",
+  "name": "Mazen Alarousy",
+  "alternateName": ["مازن العروسي"],
+  "jobTitle": "Senior Graphic Designer",
+  "description": "Senior graphic designer in Cairo, Egypt, specialising in brand identity, packaging and social media design.",
+  "url": "https://mazen-alarousy.pages.dev/",
+  "mainEntityOfPage": "https://mazen-alarousy.pages.dev/",
+  "telephone": "+201551254189",
+  "contactPoint": [{
+    "@type": "ContactPoint",
+    "telephone": "+201551254189",
+    "contactType": "business enquiries",
+    "url": "https://wa.me/201551254189",
+    "availableLanguage": ["ar", "en"]
+  }],
+  "image": "https://mazen-alarousy.pages.dev/assets/portrait.png",
+  "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "Cairo",
+    "addressRegion": "Cairo Governorate",
+    "addressCountry": "EG"
+  },
+  "knowsLanguage": ["ar", "en"],
+  "knowsAbout": ["Brand identity design", "Packaging design", "Visual identity systems", "Social media design", "Logo design", "Brand guidelines", "Print design"],
+  "hasOccupation": {
+    "@type": "Occupation",
+    "name": "Senior Graphic Designer",
+    "occupationLocation": { "@type": "Country", "name": "Egypt" }
+  },
+  "sameAs": [
+    "https://www.behance.net/mazenalarousy1418",
+    "https://www.linkedin.com/in/mazen-alarousy",
+    "https://www.instagram.com/mazen_alarousy_designer",
+    "https://nafezly.com/u/_mazen_elarousy"
+  ]
+}
+</script>
+</head>
+<body id="top">
+<a class="skip" href="#work">Skip to work</a>
+
+<header class="site-header">
+  <div class="shell header-inner">
+    <a class="wordmark" href="#top">Mazen Alarousy</a>
+    <nav class="site-nav" aria-label="Primary">
+      <a href="#work">Work</a>
+      <a href="#services">Services</a>
+      <a href="#about">About</a>
+      <a href="#cv">CV</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <a class="btn btn-mini" href="https://www.behance.net/mazenalarousy1418" target="_blank" rel="me noopener">Behance<span aria-hidden="true"> ↗</span></a>
+  </div>
+</header>
+
+<main>
+
+  <section class="hero" aria-labelledby="hero-name">
+    <div class="shell hero-grid">
+      <figure class="portrait">
+        <picture>
+          <source type="image/webp" srcset="assets/portrait-640.webp 512w, assets/portrait.webp 1000w" sizes="(max-width: 560px) calc(100vw - 40px), (max-width: 1024px) 420px, 500px">
+          <img src="assets/portrait.png" width="1000" height="1250" alt="Mazen Alarousy" fetchpriority="high">
+        </picture>
+      </figure>
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="dot" aria-hidden="true"></span>Senior graphic designer · Cairo, Egypt</p>
+        <h1 id="hero-name" class="hero-name">Mazen Alarousy</h1>
+        <p class="hero-ar" lang="ar" dir="rtl">مازن العروسي</p>
+        <p class="lede">I design <em>brand identities</em>, packaging and social campaigns from Cairo.</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#work">See the work<span aria-hidden="true"> ↓</span></a>
+          <a class="btn btn-ghost" href="#contact">Start a project</a>
+          <a class="btn btn-ghost" href="https://www.behance.net/mazenalarousy1418" target="_blank" rel="me noopener">Behance<span aria-hidden="true"> ↗</span></a>
+        </div>
+        <dl class="hero-stats">
+          <div><dt>Brand identities</dt><dd>27</dd></div>
+          <div><dt>Clients since 2020</dt><dd>300+</dd></div>
+          <div><dt>Markets</dt><dd>4</dd></div>
+        </dl>
+      </div>
+
+    </div>
+  </section>
+
+  <section class="strip-wrap" aria-label="Availability">
+    <div class="shell">
+      <p class="strip">
+        <span class="strip-left"><span class="dot dot-live" aria-hidden="true"></span>Available for freelance and full-time work</span>
+        <a class="strip-link" href="#contact">Talk to me<span aria-hidden="true"> →</span></a>
+      </p>
+    </div>
+  </section>
+
+  <section id="work" class="work" aria-labelledby="work-title">
+    <div class="shell">
+      <div class="section-head">
+        <p class="eyebrow">Selected work</p>
+        <h2 id="work-title" class="section-title">Design across brands and industries</h2>
+        <p class="section-sub">Beauty, bakery, pharma, fashion, accounting and a creative studio. <a class="link" href="https://www.behance.net/mazenalarousy1418" target="_blank" rel="me noopener">All 17 on Behance ↗</a></p>
+      </div>
+
+      <div class="work-slider" data-slider>
+        <button class="slider-arrow slider-prev" type="button" aria-label="Previous project" hidden>&#8249;</button>
+        <ul class="cards" tabindex="0" role="region" aria-label="Selected work, one project per slide">
+        <li class="card">
+          <a href="https://www.behance.net/gallery/256276047/Helen-Beauty-Visual-Identity-Packaging-Design" target="_blank" rel="noopener">
+            <span class="card-media">
+              <img src="assets/work/helen-beauty.webp" width="808" height="632" alt="The white Helen Beauty monogram over a black-and-white photograph" loading="eager" decoding="async">
+            </span>
+            <span class="card-body">
+              <span class="card-name">Helen Beauty</span>
+              <span class="card-meta">Visual identity and packaging for a skincare line</span>
+              <span class="card-tag">Identity · Packaging</span>
+            </span>
+          </a>
+        </li>
+
+        <li class="card">
+          <a href="https://www.behance.net/gallery/256250031/ITTIFAQ-Brand-Guidelines-Visual-Identity-Manual" target="_blank" rel="noopener">
+            <span class="card-media">
+              <img src="assets/work/ittifaq.webp" width="808" height="632" alt="ITTIFAQ branded lanyard and ID card on a wooden desk" loading="lazy" decoding="async">
+            </span>
+            <span class="card-body">
+              <span class="card-name">ITTIFAQ</span>
+              <span class="card-meta">Identity system and brand guidelines for an accounting firm</span>
+              <span class="card-tag">Identity · Guidelines</span>
+            </span>
+          </a>
+        </li>
+
+        <li class="card">
+          <a href="https://www.behance.net/gallery/256249613/Caramello-Donuts-Bakery-Branding-Visual-Identity" target="_blank" rel="noopener">
+            <span class="card-media">
+              <img src="assets/work/caramello.webp" width="808" height="632" alt="Caramello bakery branding: the donut logo in cream over a table of glazed donuts and pastries" loading="lazy" decoding="async">
+            </span>
+            <span class="card-body">
+              <span class="card-name">Caramello</span>
+              <span class="card-meta">Branding and packaging for a donut and bakery shop</span>
+              <span class="card-tag">Branding · Packaging</span>
+            </span>
+          </a>
+        </li>
+
+        <li class="card">
+          <a href="https://www.behance.net/gallery/258137587/ASHE-Creative-House-Brand-Identity-Design" target="_blank" rel="noopener">
+            <span class="card-media">
+              <img src="assets/work/ashe.webp" width="808" height="632" alt="ASHÉ Creative House brand guidelines cover in navy and off-white, with a curved abstract form" loading="lazy" decoding="async">
+            </span>
+            <span class="card-body">
+              <span class="card-name">ASHÉ Creative House</span>
+              <span class="card-meta">Brand identity and guidelines for a creative studio</span>
+              <span class="card-tag">Identity</span>
+            </span>
+          </a>
+        </li>
+
+        <li class="card">
+          <a href="https://www.behance.net/gallery/259653949/AORA-Pharmaceutical-Packaging-Design" target="_blank" rel="noopener">
+            <span class="card-media">
+              <img src="assets/work/aora.webp" width="808" height="632" alt="White and teal Depigmaora cartons with the product information panel visible" loading="lazy" decoding="async">
+            </span>
+            <span class="card-body">
+              <span class="card-name">AORA</span>
+              <span class="card-meta">Packaging design for a pharmaceutical brand</span>
+              <span class="card-tag">Packaging</span>
+            </span>
+          </a>
+        </li>
+
+        <li class="card">
+          <a href="https://www.behance.net/gallery/256250625/GLITZY-Clothing-Brand-Identity-Logo-Design" target="_blank" rel="noopener">
+            <span class="card-media">
+              <img src="assets/work/glitzy.webp" width="808" height="632" alt="GLITZY clothing brand logo in white on black, with a monogram mark beside the wordmark" loading="lazy" decoding="async">
+            </span>
+            <span class="card-body">
+              <span class="card-name">GLITZY</span>
+              <span class="card-meta">Logo and identity for a clothing brand</span>
+              <span class="card-tag">Logo · Identity</span>
+            </span>
+          </a>
+        </li>
+        </ul>
+        <button class="slider-arrow slider-next" type="button" aria-label="Next project" hidden>&#8250;</button>
+        <div class="slider-dots" data-dots></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="clients" class="clients" aria-label="Clients">
+    <div class="shell clients-grid">
+      <div class="mark-wall">
+        <ul class="mark-track">
+<li><img src="assets/logos/riva.png" alt="Riva Brand" width="268" height="204" loading="eager" decoding="async"></li><li><img src="assets/logos/mahmoud-talaat-f73b7c76.png" alt="Dr. Mahmoud Talaat" width="145" height="204" loading="eager" decoding="async"></li><li><img src="assets/logos/7ms-d52443cb.png" alt="7 Marketing Solutions" width="283" height="204" loading="eager" decoding="async"></li><li><img src="assets/logos/aora.png" alt="AORA" width="340" height="204" loading="eager" decoding="async"></li><li><img src="assets/logos/accd-6e685f80.png" alt="Arab Council for Childhood and Development" width="340" height="204" loading="eager" decoding="async"></li><li><img src="assets/logos/dna-design-6bd17b91.png" alt="DNA" width="290" height="204" loading="eager" decoding="async"></li><li><img src="assets/logos/heatec-32041688.png" alt="Heatec" width="241" height="204" loading="eager" decoding="async"></li><li><img src="assets/logos/integrity.png" alt="Integrity" width="274" height="204" loading="eager" decoding="async"></li><li><img src="assets/logos/ittifaq.png" alt="Ettefaq" width="340" height="204" loading="eager" decoding="async"></li><li><img src="assets/logos/mcdesigners.png" alt="MC Designers" width="316" height="204" loading="eager" decoding="async"></li><li><img src="assets/logos/minutes.png" alt="Minutes" width="156" height="204" loading="eager" decoding="async"></li><li><img src="assets/logos/o2-d1a4f63a.png" alt="O2 Performance" width="340" height="204" loading="eager" decoding="async"></li><li><img src="assets/logos/taqa-behance-2cb7ed7f.png" alt="Taqa Gas" width="340" height="204" loading="eager" decoding="async"></li><li><img src="assets/logos/fue-6730b27f.png" alt="Future University" width="340" height="204" loading="eager" decoding="async"></li><li><img src="assets/logos/arena.png" alt="ARENA Hotel" width="340" height="204" loading="eager" decoding="async"></li><li><img src="assets/logos/amarchitects.png" alt="AM. Architects" width="155" height="204" loading="eager" decoding="async"></li><li><img src="assets/logos/uec-4ab52b11.png" alt="University of East Capital" width="340" height="204" loading="eager" decoding="async"></li>
+<li aria-hidden="true"><img src="assets/logos/riva.png" alt="Riva Brand" width="268" height="204" loading="eager" decoding="async"></li><li aria-hidden="true"><img src="assets/logos/mahmoud-talaat-f73b7c76.png" alt="Dr. Mahmoud Talaat" width="145" height="204" loading="eager" decoding="async"></li><li aria-hidden="true"><img src="assets/logos/7ms-d52443cb.png" alt="7 Marketing Solutions" width="283" height="204" loading="eager" decoding="async"></li><li aria-hidden="true"><img src="assets/logos/aora.png" alt="AORA" width="340" height="204" loading="eager" decoding="async"></li><li aria-hidden="true"><img src="assets/logos/accd-6e685f80.png" alt="Arab Council for Childhood and Development" width="340" height="204" loading="eager" decoding="async"></li><li aria-hidden="true"><img src="assets/logos/dna-design-6bd17b91.png" alt="DNA" width="290" height="204" loading="eager" decoding="async"></li><li aria-hidden="true"><img src="assets/logos/heatec-32041688.png" alt="Heatec" width="241" height="204" loading="eager" decoding="async"></li><li aria-hidden="true"><img src="assets/logos/integrity.png" alt="Integrity" width="274" height="204" loading="eager" decoding="async"></li><li aria-hidden="true"><img src="assets/logos/ittifaq.png" alt="Ettefaq" width="340" height="204" loading="eager" decoding="async"></li><li aria-hidden="true"><img src="assets/logos/mcdesigners.png" alt="MC Designers" width="316" height="204" loading="eager" decoding="async"></li><li aria-hidden="true"><img src="assets/logos/minutes.png" alt="Minutes" width="156" height="204" loading="eager" decoding="async"></li><li aria-hidden="true"><img src="assets/logos/o2-d1a4f63a.png" alt="O2 Performance" width="340" height="204" loading="eager" decoding="async"></li><li aria-hidden="true"><img src="assets/logos/taqa-behance-2cb7ed7f.png" alt="Taqa Gas" width="340" height="204" loading="eager" decoding="async"></li><li aria-hidden="true"><img src="assets/logos/fue-6730b27f.png" alt="Future University" width="340" height="204" loading="eager" decoding="async"></li><li aria-hidden="true"><img src="assets/logos/arena.png" alt="ARENA Hotel" width="340" height="204" loading="eager" decoding="async"></li><li aria-hidden="true"><img src="assets/logos/amarchitects.png" alt="AM. Architects" width="155" height="204" loading="eager" decoding="async"></li><li aria-hidden="true"><img src="assets/logos/uec-4ab52b11.png" alt="University of East Capital" width="340" height="204" loading="eager" decoding="async"></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="services" class="services" aria-labelledby="services-title">
+    <span class="ghost" aria-hidden="true">IDENTITY</span>
+    <div class="shell">
+      <div class="section-head">
+        <p class="eyebrow">Services</p>
+        <h2 id="services-title" class="section-title">What I do</h2>
+      </div>
+      <ol class="service-grid">
+        <li>
+          <span class="service-num">01</span>
+          <h3>Brand identity</h3>
+          <p>Logo systems, typography, colour and the guidelines a team can follow without me in the room.</p>
+        </li>
+        <li>
+          <span class="service-num">02</span>
+          <h3>Packaging</h3>
+          <p>Print-ready artwork and structural design for skincare, food and pharmaceutical products.</p>
+        </li>
+        <li>
+          <span class="service-num">03</span>
+          <h3>Social and campaign</h3>
+          <p>Templates, campaign systems and monthly design for teams that publish every day.</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="wall" aria-label="More work">
+    <div class="wall-head shell">
+      <p class="eyebrow">More work</p>
+      <a class="link" href="https://www.behance.net/mazenalarousy1418" target="_blank" rel="me noopener">See everything on Behance ↗</a>
+    </div>
+    <div class="wall-grid">
+      <a href="https://www.behance.net/gallery/259650235/ARENA-Branding-Social-Media-Print-Design" target="_blank" rel="noopener"><img src="assets/work/arena.webp" width="808" height="632" alt="ARENA Beach Resort campaign artwork shown on screens: After Dark Halloween social posts and flyers" loading="lazy" decoding="async"></a>
+      <a href="https://www.behance.net/gallery/259651087/ASHE-ARENA-Social-Media-Carousel-Design" target="_blank" rel="noopener"><img src="assets/work/ashe-arena.webp" width="808" height="632" alt="ASHÉ social media carousel set: Arabic headlines over dark editorial layouts for ARENA" loading="lazy" decoding="async"></a>
+      <a href="https://www.behance.net/gallery/256276591/Basma-Law-Firm-Brand-Identity-Legal-Branding" target="_blank" rel="noopener"><img src="assets/work/basma.webp" width="808" height="632" alt="White Arabic Basma Law Firm logo against a dark photograph of a judge’s gavel" loading="lazy" decoding="async"></a>
+      <a href="https://www.behance.net/gallery/256613347/DNA-Design-Build-Social-Media-Visual-Identity" target="_blank" rel="noopener"><img src="assets/work/dna.webp" width="808" height="632" alt="DNA Design and Build social posts showing interiors beside a phone mockup" loading="lazy" decoding="async"></a>
+      <a href="https://www.behance.net/gallery/256783283/Dr-Ayman-Noaman-Plastic-Surgery-Social-Media-Design" target="_blank" rel="noopener"><img src="assets/work/dr-ayman.webp" width="808" height="632" alt="Dr Ayman Noaman plastic surgery social design in cream and serif type, with clinic photography" loading="lazy" decoding="async"></a>
+      <a href="https://www.behance.net/gallery/256834279/Pro-X-Gym-EMS-Technology-Social-Media-Campaign" target="_blank" rel="noopener"><img src="assets/work/pro-x.webp" width="808" height="632" alt="Pro X Gym EMS campaign artwork in electric blue, with athletes and a bold SOCIAL MEDIA headline" loading="lazy" decoding="async"></a>
+      <a href="https://www.behance.net/gallery/258060757/Taqa-Gas-Brand-Identity-Social-Media-Design" target="_blank" rel="noopener"><img src="assets/work/taqa-gas.webp" width="808" height="632" alt="Taqa Gas water heater social designs in green, with product photography in a lit display" loading="lazy" decoding="async"></a>
+      <a href="https://www.behance.net/gallery/258491563/Thomson-Water-Heaters-Social-Media-Designs" target="_blank" rel="noopener"><img src="assets/work/thomson.webp" width="808" height="632" alt="Thomson water heaters social media set in red neon, with product cards on a dark ground" loading="lazy" decoding="async"></a>
+    </div>
+  </section>
+
+  <section id="about" class="about" aria-labelledby="about-title">
+    <div class="shell about-grid">
+      <div class="about-head">
+        <p class="eyebrow">About</p>
+        <h2 id="about-title" class="section-title">From logo to launch</h2>
+        <p class="about-ar" lang="ar" dir="rtl">مصمم جرافيك سينيور في القاهرة، أعمل على الهوية البصرية والتغليف وتصميم السوشيال ميديا للشركات في مصر والسعودية والأردن وتركيا منذ 2020.</p>
+      </div>
+      <div class="about-body">
+        <p>I am a senior graphic designer based in Nasr City, Cairo. I have worked freelance since 2020 alongside in-house roles, building identities, packaging and social media design for clients in Egypt, Saudi Arabia, Jordan and Turkey.</p>
+        <p>Most of my projects start with a logo and end with a working system: brand guidelines, packaging artwork, campaign templates and the social formats a marketing team can run every month without breaking the look. I work in Photoshop, Illustrator and InDesign.</p>
+        <dl class="figures">
+          <div><dt>Clients since 2020</dt><dd>300+</dd></div>
+          <div><dt>Brand identities</dt><dd>27</dd></div>
+          <div><dt>Packaging projects</dt><dd>6</dd></div>
+          <div><dt>Markets</dt><dd>4</dd></div>
+        </dl>
+      </div>
+    </div>
+  </section>
+
+  <section id="cv" class="about" aria-labelledby="cv-title">
+    <div class="shell about-grid">
+      <div class="about-head">
+        <p class="eyebrow">CV</p>
+        <h2 id="cv-title" class="section-title">The full résumé</h2>
+        <p class="about-ar" lang="ar" dir="rtl">سيرتي الذاتية كاملة بصيغة PDF.</p>
+      </div>
+      <div class="about-body">
+        <p>Roles, clients and dates in one PDF: in-house and freelance work since 2020, the brands I have built identities for, and the tools I design in.</p>
+        <p class="contact-cta"><a class="btn btn-primary" href="assets/cv/Mazen-Alarousy-CV.pdf" target="_blank" rel="noopener">View CV (PDF) &#8599;</a></p>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="contact" aria-labelledby="contact-title">
+    <div class="shell">
+      <p class="eyebrow">Contact</p>
+      <h2 id="contact-title" class="contact-title">Have a project, or a role to fill?</h2>
+      <p class="contact-lede">Tell me about your project or the role you’re hiring for.</p>
+      <p class="contact-cta"><a class="btn btn-primary" href="https://www.linkedin.com/in/mazen-alarousy" target="_blank" rel="me noopener">Connect on LinkedIn ↗</a><a class="btn btn-ghost" href="https://www.behance.net/mazenalarousy1418" target="_blank" rel="me noopener">Behance<span aria-hidden="true"> ↗</span></a><a class="btn btn-ghost" href="https://wa.me/201551254189" target="_blank" rel="noopener">WhatsApp ↗</a></p>
+      <ul class="contact-links">
+        <li><a class="contact-phone" href="tel:+201551254189">+20 155 125 4189</a></li>
+        <li><a href="https://wa.me/201551254189" target="_blank" rel="noopener">WhatsApp ↗</a></li>
+        <li><a href="https://www.behance.net/mazenalarousy1418" target="_blank" rel="me noopener">Behance ↗</a></li>
+      </ul>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="shell footer-inner">
+    <p class="footer-mark">Mazen Alarousy</p>
+    <p>Brand identity, packaging and social design. Cairo, Egypt. <a class="footer-phone" href="tel:+201551254189">+20 155 125 4189</a></p>
+    <p>© 2026</p>
+  </div>
+</footer>
+
+</body>
+</html>
