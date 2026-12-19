@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://mazen-alarousy.pages.dev/sitemap.xml
+Sitemap: https://mezooalarousy-png.github.io/mazen-alarousy-portfolio/sitemap.xml
