@@ -37,6 +37,33 @@
 <link rel="stylesheet" href="assets/css/style.css">
 <script defer src="assets/motion.js"></script>
 <script defer src="assets/slider.js"></script>
+<script defer src="assets/intro.js"></script>
+
+<!-- Intro gate: decides before the first paint whether the search-bar intro runs.
+     First visit only, real motion only, never on a deep link into a section. -->
+<script>
+(function () {
+  try {
+    var root = document.documentElement;
+    if (localStorage.getItem('ma-intro-seen-v1')) return;
+    if (window.location.hash) return;
+    if (window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+    root.classList.add('intro-active');
+    var l = document.createElement('link');
+    l.rel = 'preload';
+    l.as = 'image';
+    l.href = 'assets/ma-logo.png';
+    document.head.appendChild(l);
+    window.__maIntroFailsafe = setTimeout(function () {
+      if (root.classList.contains('intro-done')) return;
+      root.classList.remove('intro-active');
+      var el = document.getElementById('intro');
+      if (el && el.parentNode) el.parentNode.removeChild(el);
+      try { localStorage.setItem('ma-intro-seen-v1', '1'); } catch (e) {}
+    }, 6000);
+  } catch (e) {}
+})();
+</script>
 
 <script type="application/ld+json">
 {
@@ -160,6 +187,28 @@
 </script>
 </head>
 <body id="top">
+<div class="intro" id="intro" aria-hidden="true">
+  <div class="intro-stage">
+    <div class="intro-bar">
+      <span class="intro-query">
+        <span class="intro-ph">Search</span>
+        <span class="intro-typed" id="intro-typed"></span>
+        <span class="intro-caret" aria-hidden="true"></span>
+      </span>
+      <span class="intro-key" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true" focusable="false">
+          <circle cx="11" cy="11" r="6.5"></circle>
+          <line x1="16" y1="16" x2="21" y2="21"></line>
+        </svg>
+      </span>
+    </div>
+    <figure class="intro-logo">
+      <img src="assets/ma-logo.png" width="460" height="192" alt="" aria-hidden="true" decoding="async">
+    </figure>
+    <p class="intro-hint">Tap anywhere to skip</p>
+  </div>
+</div>
+
 <a class="skip" href="#work">Skip to work</a>
 
 <header class="site-header">
