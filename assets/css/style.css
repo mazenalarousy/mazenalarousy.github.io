@@ -1457,3 +1457,262 @@ body { padding-bottom: calc(76px + env(safe-area-inset-bottom, 0px)); }
 .footer-links { display: flex; gap: 14px; flex-wrap: wrap; }
 .footer-links a { color: #8A9396; text-decoration: none; border-bottom: 1px solid rgba(255,255,255,.14); }
 .footer-links a:hover { color: var(--cyan); border-color: var(--cyan); }
+
+/* ---------- intro: the magnifier drops in, his name types, the search
+   resolves, then the whole screen lifts away and the site is underneath.
+   Home page only. In the site's own palette: near-black #050607 with the
+   cyan accent #33E2F4. Everything here is inert unless <html> has
+   .intro-active, which the inline head script adds for a first visit
+   with motion allowed. */
+
+.intro {
+  display: none;
+  --intro-bg: #050607;
+  --intro-cyan: #33E2F4;
+  --intro-cyan-soft: #6CF3FF;
+  --intro-cyan-deep: #12B8CC;
+  --intro-ink: #04191D;
+  --intro-text: #F2F5F6;
+  --intro-muted: rgba(242, 245, 246, 0.38);
+}
+
+html.intro-active .intro {
+  position: fixed;
+  inset: 0;
+  z-index: 999;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  background: var(--intro-bg);
+  overflow: hidden;
+  cursor: pointer;
+  -webkit-tap-highlight-color: transparent;
+  will-change: transform;
+}
+
+/* the page underneath must not scroll while the intro is up */
+html.intro-active,
+html.intro-active body { overflow: hidden; }
+
+.intro::before {
+  content: "";
+  position: absolute;
+  inset: -20% -10% auto -10%;
+  height: 90%;
+  background: radial-gradient(58% 58% at 50% 42%, rgba(51, 226, 244, 0.10), transparent 72%);
+  pointer-events: none;
+}
+
+.intro::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-image:
+    linear-gradient(rgba(255, 255, 255, 0.028) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255, 255, 255, 0.028) 1px, transparent 1px);
+  background-size: 62px 62px;
+  -webkit-mask-image: radial-gradient(66% 58% at 50% 44%, #000 12%, transparent 74%);
+  mask-image: radial-gradient(66% 58% at 50% 44%, #000 12%, transparent 74%);
+  pointer-events: none;
+}
+
+.intro-stage {
+  position: relative;
+  width: min(840px, calc(100vw - 40px));
+  animation: intro-stage-in 200ms ease both;
+}
+
+.intro-bar {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  min-height: 78px;
+  padding: 9px 9px 9px 30px;
+  border-radius: 22px;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  background: rgba(255, 255, 255, 0.045);
+  box-shadow: 0 26px 70px -30px rgba(0, 0, 0, 0.9), inset 0 1px 0 rgba(255, 255, 255, 0.06);
+  transition: transform 240ms cubic-bezier(.4, 0, .2, 1), opacity 170ms ease,
+              border-color 200ms ease, box-shadow 260ms ease;
+}
+
+.intro-query {
+  position: relative;
+  display: flex;
+  align-items: center;
+  flex: 1 1 auto;
+  min-width: 0;
+  min-height: 58px;
+  font-size: 24px;
+  letter-spacing: 0.01em;
+  color: var(--intro-text);
+  white-space: nowrap;
+}
+
+.intro-ph {
+  position: absolute;
+  inset-inline-start: 0;
+  color: var(--intro-muted);
+  transition: opacity 140ms ease;
+}
+
+/* the placeholder clears before the first character, never on top of it */
+.intro.is-ready .intro-ph { opacity: 0; }
+
+.intro-typed { color: var(--intro-text); }
+
+.intro-caret {
+  width: 3px;
+  height: 29px;
+  margin-inline-start: 3px;
+  background: var(--intro-cyan);
+  border-radius: 1px;
+  opacity: 0;
+}
+
+/* the caret only exists once the field is live */
+.intro.is-typing .intro-caret {
+  opacity: 1;
+  animation: intro-caret-blink 1s steps(1, end) infinite;
+}
+
+/* the magnifier: it is the first thing that moves, dropping in once */
+.intro-key {
+  position: relative;
+  flex: 0 0 auto;
+  width: 60px;
+  height: 60px;
+  display: grid;
+  place-items: center;
+  margin-inline-start: auto;
+  border-radius: 16px;
+  border: 1px solid rgba(255, 255, 255, 0.10);
+  background: rgba(255, 255, 255, 0.05);
+  color: rgba(51, 226, 244, 0.9);
+  transition: background 160ms ease, color 160ms ease, border-color 160ms ease,
+              box-shadow 200ms ease;
+}
+
+/* the drop is fired by JS on the first painted frame, so it can never start
+   before the overlay is actually on screen */
+.intro.is-dropping .intro-key {
+  animation: intro-key-drop 460ms cubic-bezier(.3, .85, .35, 1) both;
+}
+
+.intro-key svg {
+  width: 27px;
+  height: 27px;
+  display: block;
+  transition: transform 150ms ease;
+}
+
+.intro.is-pressing .intro-key {
+  background: linear-gradient(135deg, var(--intro-cyan-soft), var(--intro-cyan) 45%, var(--intro-cyan-deep));
+  border-color: var(--intro-cyan);
+  color: var(--intro-ink);
+  box-shadow: 0 10px 26px -10px rgba(51, 226, 244, 0.75);
+}
+
+.intro.is-pressing .intro-key svg { transform: scale(0.84); }
+
+.intro.is-pressing .intro-bar {
+  border-color: rgba(51, 226, 244, 0.45);
+  box-shadow: 0 26px 70px -30px rgba(0, 0, 0, 0.9), 0 0 0 1px rgba(51, 226, 244, 0.12),
+              0 0 46px -6px rgba(51, 226, 244, 0.32);
+}
+
+.intro.is-pressing .intro-key::after {
+  content: "";
+  position: absolute;
+  inset: -1px;
+  border-radius: inherit;
+  border: 2px solid var(--intro-cyan);
+  animation: intro-ripple 620ms cubic-bezier(.2, .7, .3, 1) forwards;
+  pointer-events: none;
+}
+
+/* his mark, where the search "resolves": it lands exactly on the bar */
+.intro-logo {
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: 0;
+  height: 78px;
+  margin: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  opacity: 0;
+  transform: scale(0.9);
+  pointer-events: none;
+  transition: opacity 300ms ease, transform 430ms cubic-bezier(.2, .75, .25, 1);
+}
+
+.intro-logo img { display: block; width: min(280px, 56vw); height: auto; }
+
+.intro.is-resolved .intro-bar { opacity: 0; transform: scale(0.965); }
+.intro.is-resolved .intro-hint { animation: none; opacity: 0; transition: opacity 180ms ease; }
+.intro.is-mark .intro-logo { opacity: 1; transform: scale(1); }
+
+.intro-hint {
+  margin: 20px 2px 0;
+  font-size: 13px;
+  letter-spacing: 0.04em;
+  text-align: center;
+  color: var(--intro-muted);
+  opacity: 0;
+  animation: intro-hint-in 500ms ease 900ms forwards;
+}
+
+/* the whole screen lifts away and the page is already there underneath.
+   The panel and the page are both near-black, so the lifting edge carries a
+   hairline and a shadow: without them the move reads as a drift, not a lift. */
+.intro.is-leaving {
+  animation: intro-lift 520ms cubic-bezier(.76, 0, .24, 1) forwards;
+  box-shadow: 0 1px 0 rgba(51, 226, 244, 0.28),
+              0 30px 70px rgba(0, 0, 0, 0.8),
+              0 0 60px rgba(51, 226, 244, 0.06);
+}
+
+@keyframes intro-stage-in {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes intro-key-drop {
+  0%   { opacity: 0; transform: translateY(-34px); }
+  58%  { opacity: 1; transform: translateY(4px); }
+  78%  { transform: translateY(-2px); }
+  100% { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes intro-caret-blink {
+  50% { opacity: 0; }
+}
+
+@keyframes intro-ripple {
+  from { opacity: 0.8; transform: scale(1); }
+  to { opacity: 0; transform: scale(1.9); }
+}
+
+@keyframes intro-hint-in {
+  to { opacity: 1; }
+}
+
+@keyframes intro-lift {
+  from { transform: translateY(0); }
+  to { transform: translateY(-100%); }
+}
+
+@media (max-width: 480px) {
+  html.intro-active .intro { padding: 14px; }
+  .intro-stage { width: 100%; }
+  .intro-bar { min-height: 66px; border-radius: 18px; padding: 8px 8px 8px 20px; gap: 10px; }
+  .intro-query { font-size: 19px; min-height: 50px; }
+  .intro-caret { height: 23px; }
+  .intro-key { width: 50px; height: 50px; border-radius: 14px; }
+  .intro-key svg { width: 22px; height: 22px; }
+  .intro-logo { height: 66px; }
+  .intro-logo img { width: min(215px, 60vw); }
+}
