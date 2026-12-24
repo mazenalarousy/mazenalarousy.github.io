@@ -57,43 +57,81 @@
     });
   });
 
-  /* ---------- contact form: composes an email, no server needed ---------- */
+  /* ---------- contact form: opens WhatsApp with the brief written out ---------- */
   var form = document.getElementById('contact-form');
   if (form) {
     var status = document.getElementById('form-status');
-    var to = form.getAttribute('data-mailto') || 'mazenelarousy365@gmail.com';
+    var copyBtn = document.getElementById('copy-brief');
+    var wa = form.getAttribute('data-whatsapp') || '201551254189';
 
-    form.addEventListener('submit', function (event) {
-      event.preventDefault();
+    var buildBrief = function () {
       var get = function (name) {
         var field = form.elements[name];
         return field ? String(field.value || '').trim() : '';
       };
+      var lines = [];
       var name = get('name');
       var contact = get('contact');
-      if (!name || !contact) {
+      var type = get('type');
+      var deadline = get('deadline');
+      var budget = get('budget');
+      var message = get('message');
+      if (name) lines.push('Name: ' + name);
+      if (contact) lines.push('Contact: ' + contact);
+      if (type) lines.push('Project: ' + type);
+      if (deadline) lines.push('Deadline: ' + deadline);
+      if (budget) lines.push('Budget: ' + budget);
+      if (message) {
+        if (lines.length) lines.push('');
+        lines.push(message);
+      }
+      return { text: lines.join('\n'), name: name, contact: contact, type: type };
+    };
+
+    var copyBrief = function (text) {
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        return navigator.clipboard.writeText(text);
+      }
+      var ta = document.createElement('textarea');
+      ta.value = text;
+      ta.setAttribute('readonly', '');
+      ta.style.position = 'fixed';
+      ta.style.opacity = '0';
+      document.body.appendChild(ta);
+      ta.select();
+      try { document.execCommand('copy'); } catch (e) {}
+      document.body.removeChild(ta);
+      return Promise.resolve();
+    };
+
+    form.addEventListener('submit', function (event) {
+      event.preventDefault();
+      var brief = buildBrief();
+      if (!brief.name || !brief.contact) {
         if (status) status.textContent = 'Add your name and a way to reach you, then send again.';
-        (!name ? form.elements['name'] : form.elements['contact']).focus();
+        (!brief.name ? form.elements['name'] : form.elements['contact']).focus();
         return;
       }
-      var lines = [
-        'Name: ' + name,
-        'Contact: ' + contact,
-        'Project type: ' + (get('type') || '-'),
-        'Deadline: ' + (get('deadline') || '-'),
-        'Budget: ' + (get('budget') || 'not set'),
-        '',
-        get('message') || '(no brief written)',
-        '',
-        'Sent from mazenalarousy.github.io'
-      ];
-      var subject = 'Project enquiry' + (get('type') ? ' - ' + get('type') : '') + ' - ' + name;
-      var href = 'mailto:' + to + '?subject=' + encodeURIComponent(subject) + '&body=' + encodeURIComponent(lines.join('\n'));
-      track('form_submit', { type: get('type') || 'unset' });
+      var url = 'https://wa.me/' + wa + '?text=' + encodeURIComponent(brief.text);
+      track('form_submit', { type: brief.type || 'unset', channel: 'whatsapp' });
       if (status) {
-        status.textContent = 'Opening your email app with this brief. If nothing opens, copy the text below or message me on WhatsApp.';
+        status.textContent = 'Opening WhatsApp with this brief written out. Press send there. If nothing opens, use Copy the brief or the Email button below.';
       }
-      window.location.href = href;
+      window.open(url, '_blank', 'noopener');
     });
+
+    if (copyBtn) {
+      copyBtn.addEventListener('click', function () {
+        var brief = buildBrief();
+        if (!brief.text) {
+          if (status) status.textContent = 'Fill the form first, then copy the brief.';
+          return;
+        }
+        copyBrief(brief.text).then(function () {
+          if (status) status.textContent = 'Brief copied. Paste it into WhatsApp, email or anywhere else.';
+          track('copy_brief', {});
+        });
+      });
+    }
   }
 })();
