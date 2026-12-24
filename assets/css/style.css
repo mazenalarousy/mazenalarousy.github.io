@@ -1975,39 +1975,6 @@ html.intro-active body { overflow: hidden; }
   .hero-copy > .eyebrow { font-size: 9.5px; letter-spacing: 0.1em; }
 }
 
-/* ---------- testimonials ---------- */
-.testimonials { padding: clamp(56px, 9vh, 104px) 0 0; }
-.quote-card {
-  margin: clamp(24px, 3vw, 34px) 0 0;
-  padding: clamp(26px, 4vw, 46px);
-  border: 1px solid var(--line);
-  border-radius: 26px;
-  background: var(--panel);
-  max-width: 900px;
-}
-.quote-body { margin: 0; }
-.quote-ar {
-  margin: 0;
-  font-family: var(--arabic);
-  font-size: clamp(20px, 2.2vw, 27px);
-  line-height: 1.85;
-  color: var(--text);
-  font-weight: 500;
-}
-.quote-en {
-  margin: 18px 0 0;
-  font-family: var(--serif);
-  font-style: italic;
-  font-size: clamp(17px, 1.6vw, 21px);
-  line-height: 1.5;
-  color: var(--body);
-  max-width: 52ch;
-}
-.quote-by { display: flex; align-items: baseline; gap: 12px; margin-top: 24px; padding-top: 18px; border-top: 1px solid var(--line-soft); }
-.quote-name { font-size: 15px; font-weight: 700; color: var(--text); letter-spacing: -0.01em; }
-.quote-role { font-size: 11.5px; letter-spacing: 0.14em; text-transform: uppercase; color: var(--muted); }
-.quote-note { margin: 14px 0 0; font-size: 12px; line-height: 1.6; color: var(--muted); }
-
 /* ---------- logo in the header ---------- */
 .wordmark-logo { display: inline-flex; align-items: center; }
 /* his own logo file, cropped by CSS to the MA mark: the lockup wordmark is illegible at header size */
