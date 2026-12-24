@@ -17,6 +17,7 @@
     var stored = localStorage.getItem(KEY);
     if (!stored || stored === pageLang) return;
     if (!document.body || document.body.getAttribute('data-lang-root') !== 'true') return;
+    if (pageLang !== 'en') return; // an explicit /ar/ link always wins
     if (sessionStorage.getItem('ma-lang-jumped')) return;
     sessionStorage.setItem('ma-lang-jumped', '1');
     location.replace(stored === 'ar' ? '/ar/' : '/');
