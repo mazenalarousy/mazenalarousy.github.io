@@ -73,3 +73,7 @@ html[lang="ar"] .cv-note { direction: rtl; }
   html[lang="ar"] .hero-stats dd { font-size: 22px; }
   html[lang="ar"] .hero-stats dt { font-size: 8.5px; }
 }
+html[lang="ar"] .hero-stats dd,
+html[lang="ar"] .figures dd { text-align: right; }
+html[lang="ar"] .hero-stats dt,
+html[lang="ar"] .figures dt { text-align: right; }
