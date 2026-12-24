@@ -1,0 +1,75 @@
+/* Arabic home page: right-to-left layout on top of style.css */
+
+html[lang="ar"] body {
+  font-family: var(--arabic);
+  letter-spacing: 0;
+}
+
+html[lang="ar"] .eyebrow,
+html[lang="ar"] .card-tag,
+html[lang="ar"] .quote-role,
+html[lang="ar"] .field label,
+html[lang="ar"] .filter-count,
+html[lang="ar"] .cv-note,
+html[lang="ar"] .footer-mark,
+html[lang="ar"] .btn,
+html[lang="ar"] .nav-toggle-text,
+html[lang="ar"] .footer-links,
+html[lang="ar"] .contact-links,
+html[lang="ar"] .strip,
+html[lang="ar"] .card-behance,
+html[lang="ar"] .footer-phone {
+  letter-spacing: 0;
+}
+
+html[lang="ar"] .hero-title,
+html[lang="ar"] .section-title,
+html[lang="ar"] .contact-title {
+  letter-spacing: 0;
+  line-height: 1.28;
+}
+
+html[lang="ar"] .hero-title { max-width: 26ch; }
+html[lang="ar"] .hero-ar { text-align: right; font-size: clamp(15px, 1.3vw, 18px); }
+html[lang="ar"] .lede,
+html[lang="ar"] .section-sub,
+html[lang="ar"] .about-body p,
+html[lang="ar"] .cv-copy p,
+html[lang="ar"] .contact-lede,
+html[lang="ar"] .quote-note,
+html[lang="ar"] .form-note,
+html[lang="ar"] .card-meta,
+html[lang="ar"] .service-grid p,
+html[lang="ar"] .service-grid .service-list li {
+  line-height: 1.85;
+}
+
+html[lang="ar"] .service-ar { border-top: 0; padding-top: 0; margin-top: 14px; }
+html[lang="ar"] .ghost { direction: ltr; letter-spacing: -0.05em; }
+html[lang="ar"] .mark-wall::before { left: auto; right: 0; background: linear-gradient(270deg, #050607, rgba(5, 6, 7, 0)); }
+html[lang="ar"] .mark-wall::after { right: auto; left: 0; background: linear-gradient(90deg, #050607, rgba(5, 6, 7, 0)); }
+html[lang="ar"] .skip { left: auto; right: -9999px; }
+html[lang="ar"] .skip:focus { right: 12px; left: auto; }
+html[lang="ar"] .quote-ar { font-size: clamp(19px, 2vw, 24px); }
+html[lang="ar"] .footer-en { font-family: var(--sans); font-size: 12px; color: var(--muted); }
+html[lang="ar"] .contact-email { direction: ltr; unicode-bidi: embed; }
+html[lang="ar"] .field input,
+html[lang="ar"] .field textarea,
+html[lang="ar"] .field select { text-align: right; }
+html[lang="ar"] .field input[type="text"]::placeholder,
+html[lang="ar"] .field textarea::placeholder { text-align: right; }
+html[lang="ar"] .contact-phone,
+html[lang="ar"] .footer-phone { direction: ltr; unicode-bidi: embed; }
+html[lang="ar"] .card-behance,
+html[lang="ar"] .filter-count { text-transform: none; font-size: 12px; }
+html[lang="ar"] .filter-count { letter-spacing: 0; }
+html[lang="ar"] .hero-stats dd { font-family: var(--sans); }
+html[lang="ar"] .figures { gap: 10px; }
+html[lang="ar"] .figures dt { font-size: 9.5px; line-height: 1.4; }
+html[lang="ar"] .figures dd { font-family: var(--sans); font-size: clamp(21px, 2.1vw, 27px); }
+html[lang="ar"] .cv-note { direction: rtl; }
+@media (max-width: 560px) {
+  html[lang="ar"] .hero-stats { gap: 10px; }
+  html[lang="ar"] .hero-stats dd { font-size: 22px; }
+  html[lang="ar"] .hero-stats dt { font-size: 8.5px; }
+}
