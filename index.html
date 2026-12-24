@@ -6,6 +6,10 @@
 <title>Mazen Alarousy · مازن العروسي | Senior Graphic Designer, Cairo</title>
 <meta name="description" content="Mazen Alarousy (مازن العروسي) is a senior graphic designer in Egypt and brand identity designer in Cairo, working on brand identity, packaging design and campaign design for brands in Egypt, Saudi Arabia and the Gulf.">
 <link rel="canonical" href="https://mazenalarousy.github.io/">
+<link rel="alternate" hreflang="en" href="https://mazenalarousy.github.io/">
+<link rel="alternate" hreflang="ar" href="https://mazenalarousy.github.io/ar/">
+<link rel="alternate" hreflang="x-default" href="https://mazenalarousy.github.io/">
+
 <meta name="author" content="Mazen Alarousy">
 <meta name="robots" content="index, follow, max-image-preview:large">
 <meta name="theme-color" content="#050607">
@@ -39,6 +43,7 @@
 <script defer src="assets/intro.js"></script>
 <script defer src="assets/track.js"></script>
 <script defer src="assets/site.js"></script>
+<script defer src="assets/lang.js"></script>
 
 <!-- Intro gate: decides before the first paint whether the search-bar intro runs.
      First visit only, real motion only, never on a deep link into a section. -->
@@ -187,7 +192,7 @@
 }
 </script>
 </head>
-<body id="top">
+<body id="top" data-lang-root="true">
 <div class="intro" id="intro" aria-hidden="true">
   <div class="intro-stage">
     <div class="intro-bar">
@@ -222,6 +227,10 @@
       <a href="#cv">CV</a>
       <a href="#contact">Contact</a>
     </nav>
+    <div class="lang-switch" role="group" aria-label="Language / اللغة">
+      <a class="lang-btn" href="/" hreflang="en" lang="en" data-lang="en" aria-current="true">EN</a>
+      <a class="lang-btn" href="/ar/" hreflang="ar" lang="ar" data-lang="ar">ع</a>
+    </div>
     <a class="btn btn-mini btn-cv-mini" href="assets/cv/Mazen-Alarousy-CV.pdf" download data-track="download_cv">Download CV<span aria-hidden="true"> &#8595;</span></a>
     <details class="nav-toggle">
       <summary aria-label="Open menu">
@@ -235,6 +244,10 @@
         <a href="#cv">CV</a>
         <a href="#contact">Contact</a>
         <a href="https://www.behance.net/mazenalarousy1418" target="_blank" rel="noopener">Behance<span aria-hidden="true"> ↗</span></a>
+        <div class="lang-switch" role="group" aria-label="Language / اللغة">
+          <a class="lang-btn" href="/" hreflang="en" lang="en" data-lang="en" aria-current="true">EN</a>
+          <a class="lang-btn" href="/ar/" hreflang="ar" lang="ar" data-lang="ar">ع</a>
+        </div>
         <a class="nav-panel-cta" href="assets/cv/Mazen-Alarousy-CV.pdf" download data-track="download_cv">Download CV<span aria-hidden="true"> ↓</span></a>
       </div>
     </details>
@@ -286,7 +299,7 @@
         <p class="section-sub">Brand identity, packaging and campaign work for clients in Egypt, Saudi Arabia, Jordan and Turkey. <a class="link" href="https://www.behance.net/mazenalarousy1418" target="_blank" rel="me noopener" data-track="click_behance">All 17 on Behance ↗</a></p>
       </div>
 
-      <div class="filters" role="group" aria-label="Filter projects by discipline">
+      <div class="filters" role="group" aria-label="Filter projects by discipline" data-count-one="project" data-count-many="projects">
         <button class="filter-btn" type="button" data-filter="all" aria-pressed="true">All</button>
         <button class="filter-btn" type="button" data-filter="identity" aria-pressed="false">Brand Identity</button>
         <button class="filter-btn" type="button" data-filter="packaging" aria-pressed="false">Packaging</button>
