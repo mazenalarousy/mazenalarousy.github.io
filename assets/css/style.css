@@ -2007,3 +2007,14 @@ html.intro-active body { overflow: hidden; }
 .quote-name { font-size: 15px; font-weight: 700; color: var(--text); letter-spacing: -0.01em; }
 .quote-role { font-size: 11.5px; letter-spacing: 0.14em; text-transform: uppercase; color: var(--muted); }
 .quote-note { margin: 14px 0 0; font-size: 12px; line-height: 1.6; color: var(--muted); }
+
+/* ---------- logo in the header ---------- */
+.wordmark-logo { display: inline-flex; align-items: center; }
+/* his own logo file, cropped by CSS to the MA mark: the lockup wordmark is illegible at header size */
+.wordmark-logo img { display: block; width: 108px; height: 30px; object-fit: cover; object-position: 50% 0; }
+.header-inner { min-height: 68px; }
+.wordmark-logo { margin-top: -4px; }
+@media (max-width: 720px) {
+  .wordmark-logo img { width: 100px; height: 28px; }
+  .wordmark-logo { margin-top: -3px; }
+}
