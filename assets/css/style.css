@@ -2025,3 +2025,4 @@ html.intro-active body { overflow: hidden; }
   .form-actions { flex-direction: column; align-items: stretch; }
   .form-actions .btn { width: 100%; justify-content: center; }
 }
+.contact-email { color: var(--muted); user-select: all; -webkit-user-select: all; }
