@@ -2018,3 +2018,10 @@ html.intro-active body { overflow: hidden; }
   .wordmark-logo img { width: 100px; height: 28px; }
   .wordmark-logo { margin-top: -3px; }
 }
+
+/* ---------- contact form: copy fallback ---------- */
+#copy-brief { padding: 14px 22px; font-size: 14.5px; }
+@media (max-width: 560px) {
+  .form-actions { flex-direction: column; align-items: stretch; }
+  .form-actions .btn { width: 100%; justify-content: center; }
+}
