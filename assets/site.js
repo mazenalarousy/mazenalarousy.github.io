@@ -115,7 +115,7 @@
       var url = 'https://wa.me/' + wa + '?text=' + encodeURIComponent(brief.text);
       track('form_submit', { type: brief.type || 'unset', channel: 'whatsapp' });
       if (status) {
-        status.textContent = 'Opening WhatsApp with this brief written out. Press send there. If nothing opens, use Copy the brief or the Email button below.';
+        status.textContent = 'WhatsApp is opening with your brief.';
       }
       window.open(url, '_blank', 'noopener');
     });
@@ -128,7 +128,7 @@
           return;
         }
         copyBrief(brief.text).then(function () {
-          if (status) status.textContent = 'Brief copied. Paste it into WhatsApp, email or anywhere else.';
+          if (status) status.textContent = 'Brief copied.';
           track('copy_brief', {});
         });
       });
