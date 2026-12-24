@@ -25,7 +25,11 @@
       buttons.forEach(function (btn) {
         btn.setAttribute('aria-pressed', String(btn.getAttribute('data-filter') === key));
       });
-      if (count) count.textContent = shown + (shown === 1 ? ' project' : ' projects');
+      if (count) {
+        var one = bar.getAttribute('data-count-one') || 'project';
+        var many = bar.getAttribute('data-count-many') || 'projects';
+        count.textContent = shown + ' ' + (shown === 1 ? one : many);
+      }
       if (push && history.replaceState) {
         var url = location.pathname + location.search + (key === 'all' ? '' : '#work-' + key);
         history.replaceState(null, '', key === 'all' ? location.pathname + location.search + '#work' : url);
